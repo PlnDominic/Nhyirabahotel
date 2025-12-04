@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: "Hotel Rooms & Accommodation | Jokran Hotel Bibiani - Best Rates Guaranteed",
-  description: "Explore our luxury hotel rooms in Bibiani. Standard, Deluxe, and Executive Suites with modern amenities, air conditioning, and premium service. Book now for best rates at Jokran Hotel.",
+  title: "Hotel Rooms & Accommodation | Nhyiraba Hotel Bibiani - Best Rates Guaranteed",
+  description: "Explore our luxury hotel rooms in Bibiani. Standard, Deluxe, and Executive Suites with modern amenities, air conditioning, and premium service. Book now for best rates at Nhyiraba Hotel.",
   keywords: [
     "hotel rooms Bibiani",
     "accommodation Bibiani", 
     "luxury rooms Bibiani",
-    "Jokran Hotel rooms",
+    "Nhyiraba Hotel rooms",
     "hotel booking Bibiani",
     "standard rooms Bibiani",
     "deluxe rooms Bibiani",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     "air conditioned rooms Bibiani"
   ],
   openGraph: {
-    title: "Hotel Rooms & Accommodation | Jokran Hotel Bibiani",
+    title: "Hotel Rooms & Accommodation | Nhyiraba Hotel Bibiani",
     description: "Explore our luxury hotel rooms in Bibiani. Standard, Deluxe, and Executive Suites with modern amenities and premium service.",
     images: [
       {
-        url: "/images/room-1.jpg",
+        url: "https://nhyirabahotel.com/images/300a.jpg",
         width: 1200,
         height: 630,
-        alt: "Deluxe Room at Jokran Hotel Bibiani"
+        alt: "Deluxe Room at Nhyiraba Hotel Bibiani"
       }
     ]
   }

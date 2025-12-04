@@ -74,7 +74,7 @@ export default function AdminDashboard() {
       status: "occupied",
       guest: "John Doe",
       checkOut: "2024-02-18",
-      price: 299,
+      price: 300,
     },
     {
       id: 102,
@@ -83,7 +83,7 @@ export default function AdminDashboard() {
       status: "occupied",
       guest: "Sarah Johnson",
       checkOut: "2024-02-19",
-      price: 459,
+      price: 500,
     },
     {
       id: 103,
@@ -92,7 +92,7 @@ export default function AdminDashboard() {
       status: "available",
       guest: null,
       checkOut: null,
-      price: 199,
+      price: 170,
     },
     {
       id: 104,
@@ -101,7 +101,7 @@ export default function AdminDashboard() {
       status: "maintenance",
       guest: null,
       checkOut: null,
-      price: 349,
+      price: 250,
     },
   ]
 
@@ -143,7 +143,7 @@ export default function AdminDashboard() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-4">
               <Link href="/" className="text-2xl font-bold text-chocolate-900">
-                Jokran Hotel
+                Nhyiraba Hotel
               </Link>
               <Badge variant="secondary">Admin Panel</Badge>
             </div>

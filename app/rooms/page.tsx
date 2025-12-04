@@ -10,10 +10,10 @@ import { Slider } from "@/components/ui/slider"
 import { Star, Users, Bed, Filter } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
-import Head from "next/head"
+import { TopNav } from "@/components/TopNav"
 
 export default function RoomsPage() {
-  const [priceRange, setPriceRange] = useState([300, 750])
+  const [priceRange, setPriceRange] = useState([150, 1500])
   const [selectedType, setSelectedType] = useState("all")
   const [sortBy, setSortBy] = useState("price-low")
 
@@ -22,100 +22,105 @@ export default function RoomsPage() {
       id: 1,
       name: "Standard Rooms",
       type: "standard",
-      price: 300,
-      originalPrice: 350,
-      image: "/images/room-2.jpg",
+      price: 170,
+      originalPrice: 200,
+      image: "/images/170a.jpg",
       rating: 4.6,
       reviews: 124,
       capacity: 2,
       bedType: "Queen Bed",
       size: "25 sqm",
-      amenities: ["Free WiFi", "Air Conditioning", "Room Service", "TV"],
-      features: ["City View", "Non-smoking", "Modern Bathroom"],
-      gallery: ["/images/room-2.jpg", "/images/1.jpeg"],
+      amenities: ["Free WiFi", "Air Conditioning", "TV", "Mini Fridge"],
+      features: ["Non-smoking", "Modern Bathroom", "Room Service"],
+      gallery: ["/images/170a.jpg", "/images/1.jpeg"],
       // For gallery images, see detail page
     },
     {
       id: 2,
       name: "Deluxe Rooms",
       type: "deluxe",
-      price: 500,
-      originalPrice: 550,
-      image: "/images/room-1.jpg",
+      price: 300,
+      originalPrice: 340,
+      image: "/images/300a.jpg",
       rating: 4.8,
       reviews: 89,
       capacity: 2,
       bedType: "King Bed",
       size: "35 sqm",
-      amenities: ["Free WiFi", "Ocean View", "Balcony", "Mini fridges"],
+      amenities: ["Free WiFi", "Balcony", "TV", "Mini Fridge"],
       features: ["Private Balcony", "King Size Bed", "Premium Linens", "Blackout Curtains", "Bathrobe & Slippers"],
-      gallery: ["/images/room-1.jpg", "/images/2.jpeg"],
-      // For gallery images, see detail page
+      gallery: ["/images/300a.jpg", "/images/300b.jpg", "/images/300c.jpg", "/images/300d.jpg", "/images/300e.jpg", "/images/300-wash.jpg"],
     },
     {
       id: 3,
       name: "Executive Suite",
       type: "suite",
-      price: 600,
-      originalPrice: 750,
-      image: "/images/room-3.jpg",
+      price: 500,
+      originalPrice: 550,
+      image: "/images/500.jpg",
       rating: 4.9,
       reviews: 67,
-      capacity: 4,
-      bedType: "King + Sofa Bed",
+      capacity: 2,
+      bedType: "King Bed",
       size: "55 sqm",
-      amenities: ["Free WiFi", "Living Area", "Kitchenette", "Premium View"],
-      features: ["Separate Living Area", "City View", "Executive Lounge Access"],
-      gallery: ["/images/room-3.jpg", "/images/1.jpeg", "/images/2.jpeg", "/images/3.jpeg"],
+      amenities: ["Free WiFi", "Living Area", "TV", "Mini Fridge"],
+      features: ["Separate Living Area", "Premium View", "Executive Lounge Access"],
+      gallery: ["/images/500.jpg", "/images/1.jpeg", "/images/2.jpeg", "/images/3.jpeg"],
       // For gallery images, see detail page
     },
     {
       id: 4,
       name: "Family Room",
       type: "family",
-      price: 349,
-      originalPrice: 399,
-      image: "/images/room-1.jpg",
+      price: 250,
+      originalPrice: 300,
+      image: "/images/250a.jpg",
       rating: 4.7,
       reviews: 156,
-      capacity: 4,
-      bedType: "2 Queen Beds",
+      capacity: 2,
+      bedType: "Queen Bed",
       size: "40 sqm",
-      amenities: ["Free WiFi", "Connecting Rooms", "Kids Amenities", "Extra Space"],
+      amenities: ["Free WiFi", "Extra Space", "TV", "Mini Fridge"],
       features: ["Family Friendly", "Extra Space", "Kids Welcome"],
-      gallery: ["/images/room-1.jpg", "/images/3.jpeg"],
+      gallery: [
+        "/images/250a.jpg",
+        "/images/250b.jpg",
+        "/images/250c.jpg",
+        "/images/250d.jpg",
+        "/images/250-wash.jpg",
+      ],
     },
     {
       id: 5,
       name: "Presidential Suite",
       type: "suite",
-      price: 799,
-      originalPrice: 899,
-      image: "/images/room-2.jpg",
+      price: 1500,
+      originalPrice: 1600,
+      image: "/images/1500a.jpg",
       rating: 5.0,
       reviews: 23,
-      capacity: 6,
-      bedType: "King + 2 Queens",
+      capacity: 2,
+      bedType: "King Bed",
       size: "85 sqm",
-      amenities: ["Free WiFi", "Butler Service", "Private Terrace", "Luxury Amenities"],
-      features: ["Panoramic View", "Private Terrace", "Butler Service"],
-      gallery: ["/images/room-2.jpg", "/images/2.jpeg", "/images/1.jpeg"],
+      amenities: ["Free WiFi", "Private Terrace", "TV", "Mini Fridge"],
+      features: ["Panoramic View", "Private Terrace", "Luxury Amenities"],
+      gallery: ["/images/1500a.jpg", "/images/1500b.jpg", "/images/1500c.jpg", "/images/1500d.jpg", "/images/1500-wash.jpg"],
     },
     {
       id: 6,
       name: "Business Room",
       type: "business",
-      price: 259,
-      originalPrice: 299,
-      image: "/images/room-3.jpg",
+      price: 150,
+      originalPrice: 180,
+      image: "/images/150a.jpg",
       rating: 4.5,
       reviews: 98,
       capacity: 2,
       bedType: "King Bed",
       size: "30 sqm",
-      amenities: ["Free WiFi", "Work Desk", "Business Center Access", "Express Check-in"],
+      amenities: ["Free WiFi", "Work Desk", "TV", "Mini Fridge"],
       features: ["Business Center Access", "Work Desk", "Express Services"],
-      gallery: ["/images/room-3.jpg", "/images/3.jpeg"],
+      gallery: ["/images/150a.jpg", "/images/150b.jpg", "/images/150-wash.jpg"],
     },
   ]
 
@@ -143,22 +148,8 @@ export default function RoomsPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Navigation */}
-      <nav className="bg-white shadow-sm border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link href="/" className="text-2xl font-bold text-chocolate-800">
-              Jokran Hotel
-            </Link>
-            <div className="flex items-center space-x-4">
-              <Link href="/profile">
-                <Button variant="outline">My Account</Button>
-              </Link>
-              <Link href="/admin">
-                <Button className="bg-chocolate-600 hover:bg-chocolate-700 text-white">Admin</Button>
-              </Link>
-            </div>
-          </div>
-        </div>
+      <nav className="bg-white shadow-md sticky top-0 z-50">
+        <TopNav active="rooms" />
       </nav>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -202,8 +193,8 @@ export default function RoomsPage() {
                   <Slider
                     value={priceRange}
                     onValueChange={setPriceRange}
-                    max={1000}
-                    min={200}
+                    max={1500}
+                    min={150}
                     step={50}
                     className="mb-2"
                   />

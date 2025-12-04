@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: "About Jokran Hotel | Premier Hospitality in Bibiani, Western North Region Ghana",
-  description: "Learn about Jokran Hotel, the leading luxury accommodation in Bibiani. Discover our commitment to exceptional service, modern facilities, and award-winning hospitality in the heart of Western North Region, Ghana.",
+  title: "About Nhyiraba Hotel | Premier Hospitality in Bibiani, Western North Region Ghana",
+  description: "Learn about Nhyiraba Hotel, the leading luxury accommodation in Bibiani. Discover our commitment to exceptional service, modern facilities, and award-winning hospitality in the heart of Western North Region, Ghana.",
   keywords: [
-    "about Jokran Hotel",
+    "about Nhyiraba Hotel",
     "hotel history Bibiani",
     "luxury hospitality Bibiani",
     "hotel management Bibiani",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
     "sustainable tourism Ghana"
   ],
   openGraph: {
-    title: "About Jokran Hotel | Premier Hospitality in Bibiani, Ghana",
-    description: "Learn about Jokran Hotel, the leading luxury accommodation in Bibiani. Discover our commitment to exceptional service and award-winning hospitality.",
+    title: "About Nhyiraba Hotel | Premier Hospitality in Bibiani, Ghana",
+    description: "Learn about Nhyiraba Hotel, the leading luxury accommodation in Bibiani. Discover our commitment to exceptional service and award-winning hospitality.",
     images: [
       {
-        url: "/images/hero-4.jpg",
+        url: "https://nhyirabahotel.com/images/hero-4.jpg",
         width: 1200,
         height: 630,
-        alt: "About Jokran Hotel - Premier Hospitality in Bibiani"
+        alt: "About Nhyiraba Hotel - Premier Hospitality in Bibiani"
       }
     ]
   }

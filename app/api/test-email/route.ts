@@ -30,13 +30,15 @@ export async function GET(request: NextRequest) {
     }
     
     // Create transporter
+    // Strip spaces from password (Gmail app passwords don't have spaces)
+    const emailPassword = process.env.EMAIL_PASS?.replace(/\s/g, '') || ''
     const transporter = nodemailer.createTransport({
       host: 'smtp.gmail.com',
       port: 587,
       secure: false,
       auth: {
         user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        pass: emailPassword,
       },
       connectionTimeout: 30000,
       greetingTimeout: 15000,
@@ -77,10 +79,10 @@ export async function GET(request: NextRequest) {
       const testResult = await transporter.sendMail({
         from: process.env.EMAIL_USER,
         to: process.env.EMAIL_USER, // Send to self for testing
-        subject: `🧪 Jokran Hotel Email Test - ${new Date().toISOString()}`,
+        subject: `🧪 Nhyiraba Hotel Email Test - ${new Date().toISOString()}`,
         html: `
           <h2>✅ Email Test Successful!</h2>
-          <p>This is a test email from Jokran Hotel booking system.</p>
+          <p>This is a test email from Nhyiraba Hotel booking system.</p>
           <p><strong>Timestamp:</strong> ${new Date().toISOString()}</p>
           <p><strong>Environment:</strong> ${process.env.NODE_ENV}</p>
           <p><strong>Server:</strong> Production deployment</p>
@@ -156,13 +158,15 @@ export async function POST(request: NextRequest) {
   }
   
   try {
+    // Strip spaces from password (Gmail app passwords don't have spaces)
+    const emailPassword = process.env.EMAIL_PASS?.replace(/\s/g, '') || ''
     const transporter = nodemailer.createTransport({
       host: 'smtp.gmail.com',
       port: 587,
       secure: false,
       auth: {
         user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        pass: emailPassword,
       }
     })
     
@@ -171,9 +175,9 @@ export async function POST(request: NextRequest) {
     const result = await transporter.sendMail({
       from: process.env.EMAIL_USER,
       to: testEmail,
-      subject: '🧪 Jokran Hotel Test Email',
+      subject: '🧪 Nhyiraba Hotel Test Email',
       html: `
-        <h2>Test Email from Jokran Hotel</h2>
+        <h2>Test Email from Nhyiraba Hotel</h2>
         <p>This is a test email to verify the production email system.</p>
         <p><strong>Timestamp:</strong> ${new Date().toISOString()}</p>
       `

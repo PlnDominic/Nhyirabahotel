@@ -1,121 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  
-  <!-- Homepage -->
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
   <url>
-    <loc>https://jokranhotel.com/</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/hero-1.jpg</image:loc>
-      <image:title>Jokran Hotel - Best Luxury Hotel in Bibiani</image:title>
-      <image:caption>Experience luxury at Jokran Hotel, the premier accommodation in Bibiani, Western North Region, Ghana</image:caption>
+      <image:loc>https://nhyirabahotel.com/images/hero-1.jpg</image:loc>
+      <image:title>Nhyiraba Hotel - Luxury Hotel in Bibiani, Ghana</image:title>
+      <image:caption>Experience luxury hospitality at Nhyiraba Hotel in Bibiani, Western North Region, Ghana.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/hero-2.jpg</image:loc>
-      <image:title>Jokran Hotel Lobby - Premium Accommodation</image:title>
+      <image:loc>https://nhyirabahotel.com/images/hero-2.jpg</image:loc>
+      <image:title>Nhyiraba Hotel Lobby and Reception Area</image:title>
     </image:image>
   </url>
 
-  <!-- Rooms Page -->
   <url>
-    <loc>https://jokranhotel.com/rooms</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-1.jpg</image:loc>
-      <image:title>Deluxe Rooms at Jokran Hotel Bibiani</image:title>
+      <image:loc>https://nhyirabahotel.com/images/170a.jpg</image:loc>
+      <image:title>Standard Room at Nhyiraba Hotel Bibiani</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-2.jpg</image:loc>
-      <image:title>Standard Rooms at Jokran Hotel</image:title>
+      <image:loc>https://nhyirabahotel.com/images/300a.jpg</image:loc>
+      <image:title>Deluxe Room at Nhyiraba Hotel Bibiani</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-3.jpg</image:loc>
-      <image:title>Executive Suite at Jokran Hotel</image:title>
+      <image:loc>https://nhyirabahotel.com/images/1500a.jpg</image:loc>
+      <image:title>Presidential Suite at Nhyiraba Hotel Bibiani</image:title>
     </image:image>
   </url>
 
-  <!-- Individual Room Pages -->
   <url>
-    <loc>https://jokranhotel.com/rooms/1</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms/1</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-1.jpg</image:loc>
-      <image:title>Deluxe Room - Jokran Hotel Bibiani</image:title>
+      <image:loc>https://nhyirabahotel.com/images/170a.jpg</image:loc>
+      <image:title>Standard Room - Nhyiraba Hotel Bibiani</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://jokranhotel.com/rooms/2</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms/2</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-3.jpg</image:loc>
-      <image:title>Executive Suite - Jokran Hotel Bibiani</image:title>
+      <image:loc>https://nhyirabahotel.com/images/300a.jpg</image:loc>
+      <image:title>Deluxe Room - Nhyirabah Hotel Bibiani</image:title>
     </image:image>
   </url>
 
   <url>
-    <loc>https://jokranhotel.com/rooms/3</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms/3</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://jokranhotel.com/images/room-2.jpg</image:loc>
-      <image:title>Standard Room - Jokran Hotel Bibiani</image:title>
+      <image:loc>https://nhyirabahotel.com/images/500.jpg</image:loc>
+      <image:title>Executive Suite - Nhyiraba Hotel Bibiani</image:title>
     </image:image>
   </url>
 
-  <!-- About Page -->
   <url>
-    <loc>https://jokranhotel.com/about</loc>
-    <lastmod>2025-01-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://jokranhotel.com/images/hero-4.jpg</image:loc>
-      <image:title>About Jokran Hotel - Premier Hospitality in Bibiani</image:title>
-    </image:image>
-  </url>
-
-  <!-- Contact Page -->
-  <url>
-    <loc>https://jokranhotel.com/contact</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms/4</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nhyirabahotel.com/images/250a.jpg</image:loc>
+      <image:title>Family Room - Nhyiraba Hotel Bibiani</image:title>
+    </image:image>
   </url>
 
-  <!-- Booking Page -->
   <url>
-    <loc>https://jokranhotel.com/booking</loc>
-    <lastmod>2025-01-08</lastmod>
+    <loc>https://nhyirabahotel.com/rooms/5</loc>
+    <lastmod>2025-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nhyirabahotel.com/images/1500a.jpg</image:loc>
+      <image:title>Presidential Suite - Nhyiraba Hotel Bibiani</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nhyirabahotel.com/rooms/6</loc>
+    <lastmod>2025-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nhyirabahotel.com/images/300a.jpg</image:loc>
+      <image:title>Business Room - Nhyiraba Hotel Bibiani</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nhyirabahotel.com/about</loc>
+    <lastmod>2025-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nhyirabahotel.com/images/hero-4.jpg</image:loc>
+      <image:title>About Nhyiraba Hotel in Bibiani, Ghana</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nhyirabahotel.com/contact</loc>
+    <lastmod>2025-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://nhyirabahotel.com/booking</loc>
+    <lastmod>2025-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Admin Page -->
-  <url>
-    <loc>https://jokranhotel.com/admin</loc>
-    <lastmod>2025-01-08</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <!-- Profile Page -->
-  <url>
-    <loc>https://jokranhotel.com/profile</loc>
-    <lastmod>2025-01-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-</urlset> 
+</urlset>

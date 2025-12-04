@@ -1,5 +1,5 @@
-# robots.txt for Jokran Hotel
-# https://jokranhotel.com/robots.txt
+# robots.txt for Nhyiraba Hotel
+# https://nhyirabahotel.com/robots.txt
 
 User-agent: *
 Allow: /
@@ -46,7 +46,7 @@ Allow: /public/
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://jokranhotel.com/sitemap.xml
+Sitemap: https://nhyirabahotel.com/sitemap.xml
 
 # Host directive for preferred domain
-Host: https://jokranhotel.com 
+Host: nhyirabahotel.com
